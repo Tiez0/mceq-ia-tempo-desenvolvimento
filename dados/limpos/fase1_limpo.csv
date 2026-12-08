@@ -1,0 +1,69 @@
+participante,grupo,tempo_min,proficiencia,papel,sem_interrupcao,ferramenta,experiencia
+anon126,Com IA,54.833333333333336,Beginner,Professional,True,"Cursor, Tailwind AI",Nao avancado
+anon094,Com IA,110.01666666666667,Advanced,Professional,False,GitHub Copilot,Avancado
+anon082,Com IA,88.78333333333333,Advanced,Professional,True,ChatGPT,Avancado
+anon126,Com IA,180.0,Beginner,Professional,False,"Cursor, Tailwind AI",Nao avancado
+anon009,Com IA,180.0,Beginner,Student,False,"GitHub Copilot, ChatGPT",Nao avancado
+anon047,Com IA,180.0,Advanced,Professional,False,GitHub Copilot,Avancado
+anon004,Com IA,133.73333333333332,Intermediate,Professional,True,"GitHub Copilot, Cursor",Nao avancado
+anon113,Com IA,420.0,Advanced,Professional,True,"ChatGPT, Mixtral",Avancado
+anon007,Com IA,420.0,Advanced,Professional,False,"GitHub Copilot, Microsoft Copilot",Avancado
+anon118,Com IA,126.25,Intermediate,Professional,False,"ChatGPT, JetBrains AI Assistant",Nao avancado
+anon105,Com IA,175.4,Advanced,Professional,True,GitHub Copilot,Avancado
+anon032,Com IA,63.15,Advanced,Professional,True,GitHub Copilot,Avancado
+anon090,Com IA,101.41666666666667,Advanced,Professional,True,GitHub Copilot,Avancado
+anon006,Com IA,150.0,Beginner,Professional,True,"GitHub Copilot, VS IntelliCode",Nao avancado
+anon147,Com IA,97.2,Advanced,Professional,True,GitHub Copilot,Avancado
+anon107,Com IA,120.0,Advanced,Professional,False,"GitHub Copilot, Cursor",Avancado
+anon001,Com IA,90.0,Intermediate,Researcher,False,GitHub Copilot,Nao avancado
+anon070,Com IA,90.0,Advanced,Professional,False,"GitHub Copilot, Claude",Avancado
+anon011,Com IA,330.0,Intermediate,Hobbyist,False,"JetBrains AI Assistant, GitHub Copilot, ChatGPT",Nao avancado
+anon057,Com IA,90.0,Advanced,Professional,True,Windsurf,Avancado
+anon054,Com IA,285.85,Advanced,Professional,True,"ChatGPT, Cline, Cursor",Avancado
+anon110,Com IA,300.0,Advanced,Hobbyist,False,GitHub Copilot,Avancado
+anon133,Com IA,165.16666666666666,Intermediate,Professional,True,"GitHub Copilot, Grok",Nao avancado
+anon099,Com IA,210.0,Intermediate,Professional,False,JetBrains AI Assistant,Nao avancado
+anon064,Com IA,600.0,Intermediate,Professional,False,"GitHub Copilot, ChatGPT, JetBrains AI Assistant, Gemini",Nao avancado
+anon087,Com IA,111.3,Intermediate,Professional,True,"GitHub Copilot, ChatGPT",Nao avancado
+anon073,Com IA,270.0,Advanced,Professional,False,Cursor,Avancado
+anon128,Com IA,90.0,Advanced,Professional,False,"ChatGPT, GitHub Copilot",Avancado
+anon026,Com IA,390.0,Advanced,Professional,False,JetBrains AI Assistant,Avancado
+anon085,Com IA,90.18333333333334,Advanced,Professional,False,ChatGPT,Avancado
+anon066,Com IA,154.01666666666668,Advanced,Researcher,True,"ChatGPT, Supermaven",Avancado
+anon121,Com IA,210.0,Intermediate,Professional,False,Claude,Nao avancado
+anon148,Com IA,179.16666666666666,Intermediate,Professional,False,Cursor,Nao avancado
+anon103,Com IA,84.45,Intermediate,Professional,True,GitHub Copilot,Nao avancado
+anon078,Com IA,114.81666666666666,Advanced,Professional,True,Cursor,Avancado
+anon076,Com IA,240.0,Intermediate,Professional,False,Cursor,Nao avancado
+anon045,Sem IA,175.36666666666667,Intermediate,Professional,True,,Nao avancado
+anon021,Sem IA,240.0,Advanced,Professional,False,,Avancado
+anon072,Sem IA,238.01666666666668,Advanced,Professional,True,,Avancado
+anon060,Sem IA,250.4,Intermediate,Professional,False,,Nao avancado
+anon043,Sem IA,300.0,Intermediate,Professional,False,,Nao avancado
+anon029,Sem IA,189.9,Advanced,Professional,True,,Avancado
+anon058,Sem IA,240.0,Advanced,Professional,False,,Avancado
+anon034,Sem IA,150.0,Intermediate,Professional,False,,Nao avancado
+anon134,Sem IA,212.05,Advanced,Professional,True,,Avancado
+anon062,Sem IA,180.0,Advanced,Professional,False,,Avancado
+anon074,Sem IA,120.0,Advanced,Professional,True,,Avancado
+anon150,Sem IA,198.25,Advanced,Professional,True,,Avancado
+anon012,Sem IA,210.0,Advanced,Professional,False,,Avancado
+anon008,Sem IA,124.31666666666666,Intermediate,Professional,True,,Nao avancado
+anon028,Sem IA,201.86666666666667,Advanced,Professional,True,,Avancado
+anon015,Sem IA,210.0,Advanced,Professional,False,,Avancado
+anon031,Sem IA,294.23333333333335,Intermediate,Professional,True,,Nao avancado
+anon111,Sem IA,219.01666666666668,Advanced,Professional,True,,Avancado
+anon081,Sem IA,870.0,Advanced,Professional,False,,Avancado
+anon061,Sem IA,300.0,Advanced,Professional,False,,Avancado
+anon063,Sem IA,60.0,Advanced,Professional,True,,Avancado
+anon114,Sem IA,450.0,Advanced,Professional,False,,Avancado
+anon041,Sem IA,480.0,Beginner,Professional,False,,Nao avancado
+anon142,Sem IA,146.96666666666667,Intermediate,Professional,True,,Nao avancado
+anon002,Sem IA,480.0,Intermediate,Professional,True,,Nao avancado
+anon017,Sem IA,360.0,Intermediate,Professional,False,,Nao avancado
+anon080,Sem IA,360.0,Advanced,Professional,False,,Avancado
+anon013,Sem IA,180.0,Intermediate,Professional,False,,Nao avancado
+anon116,Sem IA,480.0,Advanced,Professional,False,,Avancado
+anon056,Sem IA,90.0,Advanced,Professional,False,,Avancado
+anon124,Sem IA,320.0,Intermediate,Professional,False,,Nao avancado
+anon019,Sem IA,219.9,Advanced,Professional,True,,Avancado
